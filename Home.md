@@ -1,3 +1,5 @@
+# Comparison of the speed of execution of different implementations of loops through an array.
+
 Here I collect the ways to sort the array by js and using packets, measuring the speed on arrays of different dimensions from the power of two.
 
 [Build json logs](https://github.com/ivansglazunov/benchmark-cycles-by-array/tree/results)
