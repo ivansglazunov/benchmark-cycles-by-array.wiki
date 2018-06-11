@@ -1,0 +1,7 @@
+### Comparison of the speed of execution of different implementations of loops through an array.
+
+Here I collect the ways to sort the array by js and using packets, measuring the speed on arrays of different dimensions from the power of two.
+
+[Build json logs](https://github.com/ivansglazunov/benchmark-cycles-by-array/tree/results)
+
+[Analytics of last build log](https://qxnow01l99.codesandbox.io/%7B%22path%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2Fivansglazunov%2Fbenchmark-cycles%2Fresults%2F388030055.json%22%2C%22sorted%22%3A[%7B%22id%22%3A%22suite%22%2C%22desc%22%3Atrue%7D%2C%7B%22id%22%3A%22os%22%2C%22desc%22%3Afalse%7D%2C%7B%22id%22%3A%22platform%22%2C%22desc%22%3Afalse%7D%2C%7B%22id%22%3A%22version%22%2C%22desc%22%3Atrue%7D%2C%7B%22id%22%3A%22percent%22%2C%22desc%22%3Atrue%7D]%2C%22filtered%22%3A[%7B%22id%22%3A%22version%22%2C%22value%22%3A%7B%22allowed%22%3A[%2210.3.0%22]%2C%22regexp%22%3A%22%22%7D%7D%2C%7B%22id%22%3A%22suite%22%2C%22value%22%3A%7B%22allowed%22%3A[%22512%20cycles%22%2C%221%20cycles%22%2C%22256%20cycles%22]%2C%22regexp%22%3A%22%22%7D%7D%2C%7B%22id%22%3A%22os%22%2C%22value%22%3A%7B%22allowed%22%3A[%22Linux%2064-bit%22]%2C%22regexp%22%3A%22%22%7D%7D]%2C%22page%22%3A0%2C%22pageSize%22%3A50%7D)
